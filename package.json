@@ -96,5 +96,9 @@
   },
   "dependencies": {
     "node": "^16.13.0"
+  },
+  "resolutions": {
+    "markdown-it": "^14.3.2",
+    "linkify-it": "^5.0.2"
   }
 }
